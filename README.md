@@ -16,7 +16,7 @@
   🎯 Goals: 
 
 - Master Data Structures & Algorithms
-- Learn MERN Stack Development
+- learn Spring and Springboot 
 - Build Full Stack Projects
 - Explore Machine Learning
 - Contribute to Open Source
@@ -45,8 +45,6 @@
   <img src="https://cdn.simpleicons.org/c++/00599C" height="40" alt="cplusplus logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
   <img width="12" />
